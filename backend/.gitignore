@@ -1,0 +1,15 @@
+/vendor/
+/.env
+/.phpunit.cache/
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+/storage/*
+!/storage/framework/
+!/storage/logs/
+/storage/framework/*
+!/storage/framework/cache/
+!/storage/framework/cache/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+*.p8
+*.pem

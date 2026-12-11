@@ -1,0 +1,5 @@
+node_modules
+dist
+backend/vendor
+package-lock.json
+backend/composer.lock

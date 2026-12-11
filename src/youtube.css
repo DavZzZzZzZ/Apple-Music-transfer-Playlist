@@ -1,0 +1,188 @@
+.youtube-transfer {
+  min-width: 0;
+}
+.yt-warning {
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: #fff5e7;
+  color: #78491b;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.yt-field {
+  display: grid;
+  gap: 7px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 16px 0;
+}
+.yt-field input,
+.yt-field select {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: inherit;
+  background: white;
+  font: inherit;
+  font-weight: 400;
+}
+.yt-history {
+  display: grid;
+  gap: 10px;
+}
+.yt-history button {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 5px;
+  text-align: left;
+  white-space: normal;
+}
+.yt-history span {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.yt-history .yt-active {
+  background: #edf5ec;
+  border-color: #689572;
+}
+.yt-row {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  margin-top: 18px;
+  min-width: 0;
+}
+.yt-row-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.yt-row-heading > div {
+  flex: 1;
+  min-width: 0;
+}
+.yt-row h3 {
+  margin: 0 0 5px;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+.yt-row-heading p {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.yt-position {
+  padding-top: 2px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.yt-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: #2f6443;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.yt-choice svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.yt-candidates {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 18px 0 10px;
+}
+.yt-candidates legend {
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: 9px;
+}
+.yt-candidate {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.yt-candidate label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+.yt-candidate input {
+  margin-top: 3px;
+}
+.yt-candidate label span {
+  min-width: 0;
+}
+.yt-candidate strong {
+  display: block;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.yt-candidate small {
+  display: block;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.yt-candidate a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8125rem;
+  flex-shrink: 0;
+}
+.yt-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 22px 0;
+  font-size: 0.875rem;
+}
+.yt-final-actions {
+  margin-top: 24px;
+}
+.yt-final-actions a {
+  font-size: 0.875rem;
+}
+@media (max-width: 650px) {
+  .yt-row {
+    padding: 13px;
+  }
+  .yt-row-heading {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .yt-row-heading .badge {
+    margin-left: 20px;
+  }
+  .yt-row-heading > div {
+    flex-basis: calc(100% - 30px);
+  }
+  .yt-candidate {
+    gap: 7px;
+  }
+  .yt-candidate a {
+    align-self: flex-start;
+  }
+  .yt-pagination {
+    gap: 7px;
+    font-size: 0.75rem;
+  }
+  .yt-pagination button {
+    padding: 9px;
+  }
+}
